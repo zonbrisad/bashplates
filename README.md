@@ -294,6 +294,7 @@ To monitor the logfile simply enter the "mlog" command and `tail` will be run on
 - [ ] `bp asciie` show missaligned columns
 - [x] bp cs witch four column output looses rows
 - [x] bp command completion does not work correct in some terminals (gnome terminal)
+- [ ] externaly defined functions can be run, ie pmg ii will run ii declared in .bashrc
 
 ## TODO
 
@@ -356,7 +357,8 @@ To monitor the logfile simply enter the "mlog" command and `tail` will be run on
 - [ ] use flock for lock files
 - [ ] Change timestap format on bpBackup for better clarity use "-" to separate date
 - [ ] move shellcheck disable commands down from top of header file (does not look good to begin with them)
-- [ ] stop using bpResult for return values. nameref is probably the most likely candidate, use return only for exit codes. 
+- [ ] stop using bpResult for return values. nameref is probably the most likely candidate, use return only for exit codes.
+- [ ] add destination printout when using bpLn
 
 ## Sugestions
 
