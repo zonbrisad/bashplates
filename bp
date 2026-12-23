@@ -1651,7 +1651,7 @@ bpLn() { ##I Create symbolic link
 # $2 destination
 #
 bpCp() { ##I Copy file(s)
-  if cp -rf "$@"; then
+  if cp -Rf "$@"; then
     bpOk "Copying $(bpColorizeFile "${1}") to $(bpColorizeFile "${2}")"
     return 0
   else
@@ -1695,7 +1695,7 @@ bpBackup() { ##I Make backup of file
 
   BF="${1}_$(date +"%Y%m%d")-$(date +"%H%M%S").bak"
 
-  if cp -rf "$1" "${BF}"; then
+  if cp -Rf "$1" "${BF}"; then
     bpOk "Backing up file $(bpColorizeFile "$1") to $(bpColorizeFile "${BF}")."
     return 0
   else
@@ -2790,7 +2790,7 @@ BP_SELF_DIR="${0%/*}"
 BP_SELF_NAME=${0##*/}
 
 ##V Name of script (to be repurposed)
-BP_SELF=${0##*/}
+BP_SELF=${BP_SELF_NAME}
 
 ##V Number of arguments given to script
 BP_ARGUMENTS=$#

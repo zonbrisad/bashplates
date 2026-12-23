@@ -1619,10 +1619,10 @@ BP_TEMPLATE_VERSION="1.40beta2"
 BP_SELF_DIR="${0%/*}"
 
 ##V Name of script
-BP_SELF_NAME=$(basename "$0")
+BP_SELF_NAME=${0##*/}
 
 ##V Name of script (to be repurposed)
-BP_SELF=$(basename "$0")
+BP_SELF=${BP_SELF_NAME}
 
 ##V Number of arguments given to script
 BP_ARGUMENTS=$#

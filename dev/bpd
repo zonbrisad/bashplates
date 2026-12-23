@@ -74,7 +74,6 @@ er() { ##D Edit bashplate README file
   bpEdit "${BP_SELF_DIR}/../README.md" "$2"
 }
 
-
 ##- Open project files with diff program
 
 ddb() { ##D Diff bpdev with bp
@@ -85,11 +84,11 @@ dde() { ##D Diff bpdev with bpexample
   ${BP_DIFF} "${BP_SELF_DIR}/bpdev" "${BP_SELF_DIR}/../bpexample"
 }
 
-dtd() { ##D Diff template witdh bpdev
+ddt() { ##D Diff bpdev with template  
   ${BP_DIFF} "${BP_SELF_DIR}/bpdev" "${BP_SELF_DIR}/../templates/bashplate"
 }
 
-dtdd() { ##D Diff template-dev witdh bpdev
+ddtd() { ##D Diff bpdev with template-dev
   ${BP_DIFF} "${BP_SELF_DIR}/bpdev" "${BP_SELF_DIR}/../templates/bashplate-dev"
 }
 
@@ -97,10 +96,17 @@ dtdt() { ##D Diff template with template-dev
   ${BP_DIFF} "${BP_SELF_DIR}/../templates/bashplate" "${BP_SELF_DIR}/../templates/bashplate-dev"
 }
 
+dtb() { ##D Diff template with bp
+  ${BP_DIFF} "${BP_SELF_DIR}/../templates/bashplate" "${BP_SELF_DIR}/../bp"
+}
+
 dtf() { ##D Diff template with [file]
   ${BP_DIFF} "${BP_SELF_DIR}/../templates/bashplate" "$2"
 }
 
+ddtb() { ##D Diff template-dev with bp
+  ${BP_DIFF} "${BP_SELF_DIR}/../templates/bashplate-dev" "${BP_SELF_DIR}/../bp"
+}
 ddf() { ##D Diff bpdev with [file]
   ${BP_DIFF} "${BP_SELF_DIR}/bpdev" "$2"
 }
